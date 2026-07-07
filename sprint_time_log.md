@@ -28,9 +28,9 @@ The expected minimum amount of time each Sprint for each category is as follows:
 |----------|----------|:------:|--------------------------------------------|:-----------:|
 |6/11/26   |7:30      |IM      |Started set up of envoriment                |30 min       |
 |6/18/26   |1:45      |IM      |                                            |30 min       |
-|6/20/26   |1:00      |IM      |                                            |30           |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
+|6/20/26   |1:00      |IM      |                                            |30 min       |
+|6/23/26   |1:20      |IM      |                                            |1 hour       |
+|6/30/26   |1:30      |IM      |                                            |1 hour       |
 |          |          |        |                                            |             |
 
 _Note: Add more rows as needed._
